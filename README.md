@@ -2,7 +2,7 @@
 
 > 未来海战策略卡牌游戏，参考 KARDS（卡兹）玩法。单文件 HTML，零依赖，开箱即玩。
 
-[![Current Version](https://img.shields.io/badge/version-v6.0-blue)]()
+[![Current Version](https://img.shields.io/badge/version-v6.9-blue)]()
 [![Status](https://img.shields.io/badge/status-development-yellow)]()
 [![License](https://img.shields.io/badge/license-TBD-lightgrey)]()
 
@@ -12,11 +12,11 @@
 
 **核心玩法**：6 大阵营（苍龙/利维坦/北极熊/武士/雄鹰/灰狼）× 135 张卡 × 17 种机制 × 3 种对战模式（人机/双人热座/联机 WebSocket）。
 
-**当前版本**：V6.0 — AI 智能化升级 & 战斗动画系统（[查看 PRD](docs/prd/PRD_v6.0.md)）
+**当前版本**：V6.9 — 元一视觉完整版 + 游戏机制升级（2026-08 线上版）
 
 ## 🎮 在线试玩
 
-- **V6.0（开发版）**：https://nearapp.xyz — 当前最新
+- **V6.9（线上正式版）**：https://nearapp.xyz — 当前最新
 - **GitHub Pages 预览**：https://neargg.github.io/2035seawar/src/index-v6.html
 
 ## 📂 仓结构
@@ -30,7 +30,8 @@
 ├── .github/
 │   └── workflows/         ← CI: 自动跑 game logic 测试（元一维护）
 ├── src/                   ← 当前最新源代码（巴蒂开发）
-│   ├── index-v6.html      ← V6.0 客户端（AI+动画）
+│   ├── index-v6.9.html    ← V6.9 线上版（2026-08 从 nearapp.xyz 提取）
+│   ├── index-v6.html      ← V6.4 客户端（AI+动画）
 │   └── index-v5.1.html    ← V5.5 客户端（稳定版）
 ├── server/                ← 服务端代码（巴蒂维护）
 │   ├── game-engine.js
@@ -110,7 +111,9 @@ node tests/ai-engine.test.js
 
 ## 📜 版本
 
-- **V6.0** (开发中) — AI 评分制 + 战斗动画 + 三档难度
+- **V6.9** (线上) — 视觉完整版 + 前线阻挡规则 + 玩家固定下方
+- **V6.4** (归档) — P2 体验优化
+- **V6.0** (归档) — AI 评分制 + 战斗动画 + 三档难度
 - **V5.5** (存档) — 6 阵营完整 + 联机 + 双人热座
 - **V5.0** (MVP) — A vs B 平等对战 + 服务器权威
 - **V4.2.4** (存档) — 人机 + 联机基础版
